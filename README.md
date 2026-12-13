@@ -1,43 +1,59 @@
-# Astro Starter Kit: Minimal
+# noir-site
 
-```sh
-npm create astro@latest -- --template minimal
+The website for [Noir Desktop](https://github.com/noir-desktop): a static Astro site, hosted on Firebase Hosting.
+
+> **Status: setup only.** The page at [noir-desktop.web.app](https://noir-desktop.web.app) is a placeholder with the Noir theme. The full site is designed in the Noir Desktop Paper file and not built yet.
+
+## Why
+
+The Noir Desktop projects (shell, launcher, lock screen, palette) live in four repositories, and none of them explains the whole desktop. A visitor has to read four READMEs to see that they share one palette and one design language. This site is the single place that shows them together.
+
+## Install
+
+Requires Node.js 22.23.4 or later and npm.
+
+```bash
+git clone https://github.com/noir-desktop/noir-site
+cd noir-site
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The dev server runs at `http://localhost:4321`.
 
-## 🚀 Project Structure
+## Usage
 
-Inside of your Astro project, you'll see the following folders and files:
+| Command                | Effect                                 |
+| ---------------------- | -------------------------------------- |
+| `npm run dev`          | Start the dev server.                  |
+| `npm run build`        | Build the static site into `dist/`.    |
+| `npm run preview`      | Serve `dist/` locally.                 |
+| `npm test`             | Run the Vitest tests.                  |
+| `npm run lint`         | Run ESLint.                            |
+| `npm run format:check` | Check formatting with Prettier.        |
+| `npm run check`        | Type-check the Astro files.            |
+| `npm run deploy`       | Build and publish to Firebase Hosting. |
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Theme
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+The colors, radii and fonts come from the Foundations board of the Noir Desktop Paper file. They live in `src/styles/global.css` as Tailwind 4 theme tokens: `bg-surface-base`, `text-text-muted`, `bg-accent-primary` and `rounded-md`, among others. Do not add a color that is not in that file.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Hosting
 
-Any static assets, like images, can be placed in the `public/` directory.
+The build is static (`output: 'static'`) and is served from the `noir-desktop` site of the `nandomoreira-dev` Firebase project, at `https://noir-desktop.web.app`. `firebase.json` sets a one-year immutable cache for `/_astro/**` and these security headers on every response: `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy`.
 
-## 🧞 Commands
+To publish, log in with the Firebase CLI (`firebase login`) and run `npm run deploy`.
 
-All commands are run from the root of the project, from a terminal:
+## Security
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+The site is static HTML, CSS and fonts. It runs no server code, makes no network calls, sets no cookies and collects no data. Deploying needs write access to the Firebase project, which is a login on the maintainer's account, not a secret in this repository.
 
-## 👀 Want to learn more?
+The build tool has a known audit warning: `npm audit` reports 4 moderate findings in `css-what`, pulled in by Astro through `svgo`. They affect the build only, never the published pages. They clear when Astro updates that dependency.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Contributing
+
+Issues and pull requests are welcome. Run `npm test`, `npm run lint` and `npm run format:check` before opening a pull request.
+
+## License
+
+MIT, Fernando Moreira.
