@@ -2,7 +2,7 @@
 
 The website for [Noir Desktop](https://github.com/noir-desktop): a static Astro site, hosted on Firebase Hosting.
 
-> **Status: setup only.** The page at [noir-desktop.web.app](https://noir-desktop.web.app) is a placeholder with the Noir theme. The full site is designed in the Noir Desktop Paper file and not built yet.
+> **Status: setup only.** The page at [noir-desktop.dev](https://noir-desktop.dev) is a placeholder with the Noir theme. The full site is designed in the Noir Desktop Paper file and not built yet.
 
 ## Why
 
@@ -40,7 +40,7 @@ The colors, radii and fonts come from the Foundations board of the Noir Desktop 
 
 ## Hosting
 
-The build is static (`output: 'static'`) and is served from the `noir-desktop` site of the `nandomoreira-dev` Firebase project, at `https://noir-desktop.web.app`. `firebase.json` sets a one-year immutable cache for `/_astro/**` and these security headers on every response: `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy`.
+The build is static (`output: 'static'`) and is served from the `noir-desktop` site of the `nandomoreira-dev` Firebase project, at `https://noir-desktop.dev`. `firebase.json` sets a one-year immutable cache for `/_astro/**` and these security headers on every response: `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy`.
 
 To publish, log in with the Firebase CLI (`firebase login`) and run `npm run deploy`.
 
