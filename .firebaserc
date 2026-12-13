@@ -1,0 +1,8 @@
+{
+  "projects": { "default": "nandomoreira-dev" },
+  "targets": {
+    "nandomoreira-dev": {
+      "hosting": { "noir-desktop": ["noir-desktop"] }
+    }
+  }
+}
