@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="noir-desktop"
+  description="A Wayland desktop where the shell, the launcher, the lock screen and the colors are made together."
+>
+  <main class="mx-auto flex min-h-screen max-w-5xl flex-col justify-center gap-6 px-8">
+    <div class="flex items-center gap-2.5">
+      <span class="size-3 rounded-sm bg-accent-primary"></span>
+      <span class="text-base font-semibold">noir-desktop</span>
+    </div>
+    <h1 class="max-w-4xl text-6xl font-semibold tracking-tight text-balance">
+      A Wayland desktop where every color comes from one palette.
+    </h1>
+    <p class="max-w-xl text-lg text-text-muted">
+      A shell, a launcher, a lock screen and a palette, made together for CachyOS with Umbriel and
+      Niri. The full site is coming soon.
+    </p>
+    <div class="flex items-center gap-3 pt-2">
+      <a
+        class="inline-flex h-10 items-center rounded-md bg-accent-primary px-5 text-sm font-semibold text-accent-on-primary"
+        href="https://github.com/noir-desktop"
+      >
+        View on GitHub
+      </a>
+    </div>
+  </main>
+</Base>
