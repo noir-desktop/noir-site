@@ -6,6 +6,13 @@ This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [0.1.1](https://github.com/noir-desktop/noir-site/compare/v0.1.0...v0.1.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **release:** omit the component prefix from release tags ([f273184](https://github.com/noir-desktop/noir-site/commit/f2731848a383d19384564696163557d5f36a1439))
+
 ## [Unreleased]
 
 ## [0.1.0] - 2026-12-17
