@@ -6,7 +6,7 @@ The website for [Noir Desktop](https://github.com/noir-desktop): a static Astro 
 
 ## Why
 
-The Noir Desktop projects (shell, launcher, lock screen, palette) live in four repositories, and none of them explains the whole desktop. A visitor has to read four READMEs to see that they share one palette and one design language. This site is the single place that shows them together.
+The Noir Desktop projects (shell, launcher, lock screen, ports and more) live in separate repositories, and none of them explains the whole desktop. A visitor has to read several READMEs to see that they share one palette and one design language. This site is the single place that shows them together.
 
 ## Install
 
